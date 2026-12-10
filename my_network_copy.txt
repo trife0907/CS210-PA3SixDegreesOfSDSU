@@ -1,0 +1,47 @@
+PERSON Tracer Time-jumping adventurer who brings energy to every mission
+PERSON Winston Brilliant scientist who enjoys peanut butter and inspiring his team
+PERSON Mei Climate scientist who keeps her friends close and her enemies frozen
+PERSON Mercy Dedicated doctor who always makes sure everyone gets home safely
+PERSON Genji Cybernetic ninja working toward balance and inner peace
+PERSON Hanzo Skilled archer carrying a complicated family history
+PERSON Cassidy Wandering gunslinger with a sharp aim and a dry sense of humor
+PERSON Ashe Leader of the Deadlock Gang who lets BOB handle the heavy lifting
+PERSON Echo Adaptive robot who loves learning new skills from everyone she meets
+PERSON Sojourn Cybernetic soldier who values discipline and a solid plan
+PERSON Reaper Shadowy fighter who takes every group photo too seriously
+PERSON Widowmaker Patient sniper who prefers quiet rooftops to crowded parties
+PERSON Sombra Elusive hacker who somehow already knows the group chat password
+PERSON Moira Ambitious scientist whose experiments raise more questions than answers
+PERSON Junkrat Explosives enthusiast who considers every problem a demolition project
+PERSON Roadhog Quiet enforcer who keeps Junkrat out of slightly more trouble
+PERSON Test1 test
+PERSON Test2 test
+PERSON Test3 test
+PERSON Test4 test
+PERSON Test5 test
+PERSON Test6 test
+PERSON Test7 test
+PERSON Test8 test
+PERSON Test9 test
+PERSON Test10 test
+PERSON Test11 test
+PERSON Test12 test
+PERSON Test13 test
+
+FRIENDS Tracer Winston
+FRIENDS Tracer Mei
+FRIENDS Winston Mercy
+FRIENDS Mei Mercy
+FRIENDS Mercy Genji
+FRIENDS Genji Hanzo
+FRIENDS Hanzo Cassidy
+FRIENDS Cassidy Ashe
+FRIENDS Ashe Echo
+FRIENDS Echo Sojourn
+
+FRIENDS Reaper Widowmaker
+FRIENDS Widowmaker Sombra
+FRIENDS Sombra Moira
+FRIENDS Moira Reaper
+
+FRIENDS Junkrat Roadhog
